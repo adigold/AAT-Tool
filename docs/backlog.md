@@ -12,6 +12,7 @@ After adding an item run `node ~/.claude/scripts/backlog-linear.mjs --send`; `--
 
 ## Done
 
+- [x] **BL-11** `P2 · Medium` **Connect Netlify to GitHub:** linked the Netlify project aat-tool to github.com/adigold/AAT-Tool (branch main, publish folder site/, no build step, previews from outside pull requests need approval). A test build from GitHub at commit a6a1f18 succeeded and is live. Adi, 2026-12-07. · done 2026-12-07
 - [x] **BL-10** `P1 · Medium` **WordPress version on the landing page:** added an "On WordPress? There is a plugin." card to the Install section of site/index.html (download link, install guide link, credit to Tzur Rupin at Dots) and a "WordPress plugin" chip in the hero that jumps to it, as promised to Tzur. Adi, 2026-12-07. · done 2026-12-07
 - [x] **BL-9** `P1 · High` **Review and merge Dots' WordPress plugin pull request (#1):** reviewed the pull request from Tzur (Dots) that adds wordpress/aat-review (access checks, guest link, stored comments, zip equals source, bundled screenshot library equals the official 4.7.0 release); no blockers, merged as a738027; reply to Tzur drafted. Three small notes kept for later (see chat). Adi, 2026-12-07. · done 2026-12-07
 - [x] **BL-8** `P2 · Medium` **Reply to Tzur (Dots) about the WordPress plugin:** Dots adapted AAT into a WordPress plugin (shared comments, guest review link, resolve/reopen, Alpine and RTL fixes) and asked to contribute it back by pull request or publish it separately with credit. Draft the reply for Adi to send. Adi, 2026-12-07. · done 2026-12-07
