@@ -1,5 +1,6 @@
 /*
- * AAT Review: the in-page tool. Adapted from AAT (github.com/adigold/AAT-Tool): same tray, pin, pen,
+ * AAT Review by Dots™, built by Tzur Rupin (linkedin.com/in/tzrupin).
+ * The in-page tool. Adapted from AAT (github.com/adigold/AAT-Tool): same tray, pin, pen,
  * comment box, pins, notes panel and prompt, but notes are saved in WordPress and shared with the
  * team and with anyone who has the review link. Loaded by loader.js only for those people.
  * The UI sits in a shadow root so the site's CSS cannot touch it.

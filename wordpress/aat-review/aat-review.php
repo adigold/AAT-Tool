@@ -2,10 +2,12 @@
 /**
  * Plugin Name:       AAT Review
  * Description:       Pin comments on any element of the site, or circle things with a red pen, and turn each comment into a ready prompt for Claude. Comments are shared with your team and with anyone who has the review link.
- * Version:           1.0.4
+ * Version:           1.0.5
  * Requires at least: 5.8
  * Requires PHP:      7.4
- * Author:            Dots (adapted from AAT, github.com/adigold/AAT-Tool)
+ * Plugin URI:        https://github.com/adigold/AAT-Tool/tree/main/wordpress
+ * Author:            Dots™, built by Tzur Rupin (adapted from AAT by Adi Goldstein)
+ * Author URI:        https://www.linkedin.com/in/tzrupin/
  * License:           MIT
  * Text Domain:       aat-review
  */
@@ -14,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'AAT_REVIEW_VERSION', '1.0.4' );
+define( 'AAT_REVIEW_VERSION', '1.0.5' );
 
 final class AAT_Review {
 	const OPT       = 'aat_review_settings';
@@ -520,6 +522,8 @@ final class AAT_Review {
 				<li>Screenshots are stored in the database, not in the Media Library, and are only shown to people with the link or an editor login.</li>
 				<li>Names typed by guests are not verified. Editors show with their WordPress name.</li>
 			</ul>
+
+			<p class="description">AAT Review by <a href="https://dotstech.com" target="_blank" rel="noopener">Dots™</a>, built by <a href="https://www.linkedin.com/in/tzrupin/" target="_blank" rel="noopener">Tzur Rupin</a>. Based on <a href="https://github.com/adigold/AAT-Tool" target="_blank" rel="noopener">AAT</a> by Adi Goldstein.</p>
 		</div>
 		<?php
 	}

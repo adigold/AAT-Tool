@@ -137,7 +137,7 @@ The full step list, the design spec and the 15 point verification checklist are 
 
 ### WordPress
 
-A WordPress plugin version lives in [`wordpress/`](./wordpress). Upload [`aat-review.zip`](./wordpress/aat-review.zip) in **Plugins > Add New > Upload Plugin**. Comments are shared with your team, and people without a WordPress account can comment through a review link. Contributed by [Dots](https://dotstech.com). See [`wordpress/README.md`](./wordpress/README.md).
+A WordPress plugin version lives in [`wordpress/`](./wordpress). Upload [`aat-review.zip`](./wordpress/aat-review.zip) in **Plugins > Add New > Upload Plugin**. Comments are shared with your team, and people without a WordPress account can comment through a review link. Built by [Tzur Rupin](https://www.linkedin.com/in/tzrupin/) at [Dots™](https://dotstech.com). See [`wordpress/README.md`](./wordpress/README.md).
 
 ## Configuration
 

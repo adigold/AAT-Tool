@@ -7,7 +7,7 @@ The WordPress version of AAT, as a plugin. Same tray, pin, pen and prompt as the
 - **Team workflow.** Resolve and reopen comments. Editors can delete any comment, guests only their own. A one-click "copy review link for this page" button.
 - **Right-to-left text.** Comments in Hebrew or Arabic display correctly.
 
-Contributed by [Dots](https://dotstech.com).
+Built by [Tzur Rupin](https://www.linkedin.com/in/tzrupin/) at [Dots™](https://dotstech.com).
 
 ## Install
 
@@ -51,3 +51,11 @@ aat-review/
 ## Differences from the Next.js version
 
 The Next.js version keeps notes in the browser and is for admins only. This version is for review with a team and outside people, so comments are stored on the site and a link holder can add them. Everything else (the tray, the pen, the prompt format, the design) follows [`SKILL.md`](../SKILL.md).
+
+## Credits
+
+- Built by [Tzur Rupin](https://www.linkedin.com/in/tzrupin/) at [Dots™](https://dotstech.com).
+- Based on [AAT](https://github.com/adigold/AAT-Tool) by Adi Goldstein.
+- Screenshots by [modern-screenshot](https://github.com/qq15725/modern-screenshot) (MIT).
+
+Dots™ is a trademark of Dots. The code is MIT licensed like the rest of this repo.

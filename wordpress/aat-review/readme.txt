@@ -1,7 +1,8 @@
 === AAT Review ===
 Requires at least: 5.8
 Requires PHP: 7.4
-Stable tag: 1.0.4
+Contributors: Dots, Tzur Rupin
+Stable tag: 1.0.5
 License: MIT
 
 Pin comments on any element of the site, or circle things with a red pen. Each comment becomes a ready prompt for Claude. Shared with your team and with anyone who has the review link.
@@ -22,5 +23,7 @@ Pin comments on any element of the site, or circle things with a red pen. Each c
 * Deleting the plugin removes its settings, comments and screenshots.
 
 == Credits ==
+
+Built by Tzur Rupin (https://www.linkedin.com/in/tzrupin/) at Dots™ (https://dotstech.com). Dots is a trademark of Dots.
 
 Based on AAT, the Admin Annotation Tool (https://github.com/adigold/AAT-Tool). Screenshots by modern-screenshot (MIT, https://github.com/qq15725/modern-screenshot).
