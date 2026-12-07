@@ -221,6 +221,15 @@
     .ask code { font: 14px var(--mono); color: var(--ink); background: var(--paper); border: 2px solid var(--ink); border-radius: 8px; padding: 6px 10px; box-shadow: 3px 3px 0 var(--ink); }
     .small { margin-top: 22px; font-size: 15px; color: var(--mute); }
     .small a { color: var(--ink); font-weight: 700; }
+    .wp { margin-top: 34px; padding: 24px 24px 26px; }
+    .wp h3 { margin: 0 0 6px; font-size: 20px; letter-spacing: -0.015em; }
+    .wp p { margin: 0; color: var(--ink2); font-size: 15.5px; }
+    .wp .acts { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 14px; }
+    .wp .btn { font-size: 15px; padding: 10px 16px; }
+    .wp .by { margin-top: 16px; font-size: 14px; color: var(--mute); }
+    .wp .by a { color: var(--ink); font-weight: 700; }
+    a.chip { color: var(--ink); text-decoration: none; }
+    a.chip:hover { box-shadow: 5px 5px 0 var(--ink); }
 
     footer { margin-top: 120px; padding-bottom: 32px; }
     footer .bar { display: flex; gap: 16px; justify-content: space-between; align-items: center; flex-wrap: wrap; padding: 18px 22px; font-size: 15px; }
@@ -312,6 +321,7 @@
         <span class="chip">Next.js App Router</span>
         <span class="chip">React 18+</span>
         <span class="chip">Tailwind CSS v4</span>
+        <a class="chip" href="#wordpress">WordPress plugin</a>
         <span class="chip">Claude Code skill</span>
         <span class="chip">MIT license</span>
       </div>
@@ -415,6 +425,16 @@ Find these elements in the codebase (search for the visible text, the React comp
         <div class="shell"><button class="copy" id="copyCmd" type="button">Copy</button><span class="p">$ </span><span id="cmd">git clone https://github.com/adigold/AAT-Tool.git ~/.claude/skills/admin-annotation-tool</span></div>
         <div class="ask">Then, in your project: <code>"Add AAT to this app"</code></div>
         <p class="small">Prefer doing it by hand? Follow <a href="https://github.com/adigold/AAT-Tool/blob/main/SKILL.md">SKILL.md</a> in the repo. Requires Next.js App Router, React and Tailwind CSS v4.</p>
+
+        <div class="wp box" id="wordpress">
+          <h3>On WordPress? There is a plugin.</h3>
+          <p>AAT Review brings the same tray, pin, pen and prompt to any WordPress site. Comments are shared with your whole team, and people without a WordPress account can comment through a review link.</p>
+          <div class="acts">
+            <a class="btn" href="https://github.com/adigold/AAT-Tool/raw/main/wordpress/aat-review.zip">Download the plugin</a>
+            <a class="btn ghost" href="https://github.com/adigold/AAT-Tool/tree/main/wordpress">How to install and use it</a>
+          </div>
+          <p class="by">Built by <a href="https://www.linkedin.com/in/tzrupin/">Tzur Rupin</a> at <a href="https://dotstech.com">Dots™</a>.</p>
+        </div>
       </div>
     </section>
   </main>
