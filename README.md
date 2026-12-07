@@ -135,6 +135,10 @@ Requirements: **Next.js App Router**, **React 18+**, **Tailwind CSS v4**.
 
 The full step list, the design spec and the 15 point verification checklist are in [`SKILL.md`](./SKILL.md).
 
+### WordPress
+
+A WordPress plugin version lives in [`wordpress/`](./wordpress). Upload [`aat-review.zip`](./wordpress/aat-review.zip) in **Plugins > Add New > Upload Plugin**. Comments are shared with your team, and people without a WordPress account can comment through a review link. Built by [Tzur Rupin](https://www.linkedin.com/in/tzrupin/) at [Dots™](https://dotstech.com). See [`wordpress/README.md`](./wordpress/README.md).
+
 ## Configuration
 
 Everything you are meant to edit lives in [`config.ts`](./references/components/aat/config.ts):
@@ -180,6 +184,7 @@ site/                       The landing page (plain HTML)
   playground/               Demo admin dashboard the playground annotates
   assets/                   Logo, demo video, GIF and images
 demo-video/                 The HyperFrames source of the demo video
+wordpress/                  The WordPress plugin version (AAT Review)
 ```
 
 ## Contributing

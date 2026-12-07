@@ -2,6 +2,10 @@
 
 All notable changes to this project are listed here.
 
+## Unreleased
+
+- WordPress plugin version in `wordpress/` (AAT Review 1.0.5), built by [Tzur Rupin](https://www.linkedin.com/in/tzrupin/) at Dots™: shared comments, a review link for people without an account, resolve and reopen, and right-to-left text.
+
 ## 1.0.0 (2026-10-16)
 
 First public release.

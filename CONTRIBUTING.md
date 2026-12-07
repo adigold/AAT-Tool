@@ -16,6 +16,7 @@ Thanks for helping. AAT is small on purpose, so the bar for new features is "doe
 - `references/` is the source that gets copied into an app.
 - `site/` is the landing page (plain HTML, CSS and a little JS).
 - `demo-video/` is the HyperFrames source of the demo video.
+- `wordpress/` is the WordPress plugin version. If you change it, rebuild `wordpress/aat-review.zip` with the `aat-review/` folder at its root and bump the version in `aat-review.php` and `readme.txt`.
 
 ## Making a change
 
