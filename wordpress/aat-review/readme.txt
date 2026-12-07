@@ -24,6 +24,6 @@ Pin comments on any element of the site, or circle things with a red pen. Each c
 
 == Credits ==
 
-Built by Tzur Rupin (https://www.linkedin.com/in/tzrupin/) at Dots™ (https://dotstech.com). Dots is a trademark of Dots.
+Built by Tzur Rupin (https://www.linkedin.com/in/tzrupin/) at Dots™ (https://dotstech.com). Dots is a trademark of Dots US Inc.
 
 Based on AAT, the Admin Annotation Tool (https://github.com/adigold/AAT-Tool). Screenshots by modern-screenshot (MIT, https://github.com/qq15725/modern-screenshot).

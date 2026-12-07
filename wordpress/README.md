@@ -58,4 +58,4 @@ The Next.js version keeps notes in the browser and is for admins only. This vers
 - Based on [AAT](https://github.com/adigold/AAT-Tool) by Adi Goldstein.
 - Screenshots by [modern-screenshot](https://github.com/qq15725/modern-screenshot) (MIT).
 
-Dots™ is a trademark of Dots. The code is MIT licensed like the rest of this repo.
+Dots™ is a trademark of Dots US Inc. The code is MIT licensed like the rest of this repo.
